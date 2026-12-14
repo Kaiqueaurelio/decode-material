@@ -48,7 +48,7 @@ fn failed_profile_preparation_does_not_start_with_stable() {
 fn materialcraft_profile_spec_preserves_fencing_configuration() {
     let spec = spec();
     assert_eq!(spec.app_id, "materialcraft");
-    assert_eq!(spec.display_name, "MaterialCraft");
+    assert_eq!(spec.display_name, "Decode Material");
     assert_eq!(spec.stable_dir_names, &["materialcraft", "MaterialCraft"]);
     assert_eq!(spec.stable_package_id, "ai.storyteller.materialcraft");
     assert_eq!(spec.nightly_package_id, "ai.storyteller.materialcraft.nightly");

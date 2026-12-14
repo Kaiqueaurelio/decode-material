@@ -20,7 +20,7 @@ pub fn spec() -> AppProfileSpec {
 fn spec_with_env(env: &impl Fn(&str) -> Option<OsString>) -> AppProfileSpec {
     AppProfileSpec {
         app_id: APP_ID,
-        display_name: "MaterialCraft",
+        display_name: "Decode Material",
         stable_dir_names: &["materialcraft", "MaterialCraft"],
         stable_package_id: "ai.storyteller.materialcraft",
         nightly_package_id: "ai.storyteller.materialcraft.nightly",

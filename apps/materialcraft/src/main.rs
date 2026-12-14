@@ -410,7 +410,7 @@ fn main() {
             }
 
             Ok(Box::new(app.with_display_loss_recovery(|message| {
-                let _ = rfd::MessageDialog::new().set_title("MaterialCraft").set_description(message).set_level(rfd::MessageLevel::Error).show();
+                let _ = rfd::MessageDialog::new().set_title("Decode Material").set_description(message).set_level(rfd::MessageLevel::Error).show();
             })))
         }),
     );
